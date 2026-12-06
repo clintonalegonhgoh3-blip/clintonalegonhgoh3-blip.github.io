@@ -1,0 +1,30 @@
+[
+  {
+    "titre": "Python Essentials 1",
+    "organisme": "Cisco Networking Academy & OpenEDG Python Institute",
+    "date": "Février 2026",
+    "image": "assets/img/certifications/python-essentials-1.jpg",
+    "fichier": "assets/docs/certifications/python-essentials-1.pdf"
+  },
+  {
+    "titre": "English for IT 2",
+    "organisme": "Cisco Networking Academy & OpenEDG",
+    "date": "Mars 2026",
+    "image": "assets/img/certifications/english-for-it-2.jpg",
+    "fichier": "assets/docs/certifications/english-for-it-2.pdf"
+  },
+  {
+    "titre": "English for IT 1",
+    "organisme": "Cisco Networking Academy & OpenEDG",
+    "date": "Mars 2026",
+    "image": "assets/img/certifications/english-for-it-1.jpg",
+    "fichier": "assets/docs/certifications/english-for-it-1.pdf"
+  },
+  {
+    "titre": "Computer Hardware Basics",
+    "organisme": "Cisco Networking Academy",
+    "date": "Décembre 2025",
+    "image": "assets/img/certifications/computer-hardware-basics.jpg",
+    "fichier": "assets/docs/certifications/computer-hardware-basics.pdf"
+  }
+]

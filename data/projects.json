@@ -1,0 +1,239 @@
+[
+  {
+    "id": "network-monitor-solarwinds",
+    "titre": "Supervision réseau d'entreprise avec SolarWinds NPM",
+    "resume": "Déploiement d'une plateforme de supervision professionnelle dans un laboratoire virtualisé : découverte automatique du parc, suivi des performances en temps réel, alertes et centralisation des journaux. Validé par un jury à travers 10 démonstrations.",
+    "annee": "2026",
+    "categorie": "Réseaux & supervision",
+    "vedette": true,
+    "image": "assets/img/projets/solarwinds/03-tableau-de-bord.png",
+    "sigle": "NPM",
+    "tags": [
+      "SolarWinds NPM",
+      "SNMP",
+      "WMI",
+      "Syslog",
+      "VMware",
+      "Nmap"
+    ],
+    "contexte": "Projet professionnel étudiant (PPE 300, promo 2026) à IPNET Institute of Technology, Lomé. Une entreprise sans supervision centralisée découvre ses pannes trop tard. L'objectif était de passer d'une gestion réactive à une gestion proactive : superviser tous les équipements en temps réel, être alerté dès qu'un seuil est dépassé, centraliser les journaux et sécuriser l'accès à la console.",
+    "realisations": [
+      "Laboratoire VMware sur le réseau 192.168.200.0/24 : Windows Server 2022 (SolarWinds Orion + SQL Server Express), Windows 10, Ubuntu et Kali Linux",
+      "Découverte automatique des 5 nœuds actifs du réseau (ICMP / Network Sonar Discovery)",
+      "Supervision de Windows 10 via WMI et d'Ubuntu via SNMP v2c, sans agent",
+      "Alerte de surcharge CPU déclenchée en temps réel et centralisation Syslog",
+      "Audit de ports avec Nmap et simulation d'un pic de trafic (plus de 500 000 paquets)",
+      "Contrôle d'accès par rôles (RBAC) : compte d'audit en lecture seule",
+      "10 livrables : architecture Visio, manuel de déploiement, BOM, offre technique, facture proforma, cahier de recettes, planning, présentations"
+    ],
+    "technologies": [
+      "SolarWinds NPM / Orion",
+      "Windows Server 2022",
+      "SQL Server Express",
+      "Ubuntu",
+      "Kali Linux",
+      "VMware Workstation",
+      "ICMP, SNMP v2c, WMI, Syslog, SSH",
+      "Nmap",
+      "Visio"
+    ],
+    "role": "Rédaction du cahier de recettes et mise en place du laboratoire de test.",
+    "equipe": "Équipe de trois avec ALOUA Essowe Kenneth et KPOWBIE Christ'Bialo Merveil, encadrée par M. ALABA Robert.",
+    "galerie": [
+      {
+        "src": "assets/img/projets/solarwinds/00-affiche-jpope.jpg",
+        "legende": "Affiche présentée à la Journée Portes Ouvertes Projets Étudiants"
+      },
+      {
+        "src": "assets/img/projets/solarwinds/01-decouverte-5-noeuds.png",
+        "legende": "Découverte automatique : 5 nœuds trouvés"
+      },
+      {
+        "src": "assets/img/projets/solarwinds/02-import-noeuds.png",
+        "legende": "Import des machines détectées (ICMP, WMI)"
+      },
+      {
+        "src": "assets/img/projets/solarwinds/03-tableau-de-bord.png",
+        "legende": "Tableau de bord : état des nœuds"
+      },
+      {
+        "src": "assets/img/projets/solarwinds/04-alerte-cpu.png",
+        "legende": "Création de l'alerte « Surcharge CPU »"
+      },
+      {
+        "src": "assets/img/projets/solarwinds/05-audit-nmap.png",
+        "legende": "Audit de ports Nmap depuis Kali"
+      },
+      {
+        "src": "assets/img/projets/solarwinds/06-pic-trafic.png",
+        "legende": "Génération d'un pic de trafic"
+      },
+      {
+        "src": "assets/img/projets/solarwinds/07-rbac-comptes.png",
+        "legende": "Compte d'audit sans droits d'administration"
+      }
+    ],
+    "liens": []
+  },
+  {
+    "id": "gestionpro-active-directory",
+    "titre": "GestionPro : infrastructure Active Directory",
+    "resume": "Mise en place complète, sur VMware, de l'infrastructure IT d'une entreprise fictive de 4 départements : contrôleur de domaine, utilisateurs et groupes, GPO de déploiement logiciel et partages sécurisés.",
+    "annee": "2026",
+    "categorie": "Systèmes",
+    "vedette": false,
+    "image": "",
+    "sigle": "AD",
+    "tags": [
+      "Windows Server 2022",
+      "AD DS",
+      "GPO",
+      "NTFS",
+      "DNS"
+    ],
+    "contexte": "TP 3, 4 et 5 du module NET 303 (Licence Informatique, spécialité Cybersécurité, IPNET). L'entreprise fictive GestionPro compte quatre départements : Direction, RH, Informatique et Comptabilité.",
+    "realisations": [
+      "Contrôleur de domaine Windows Server 2022 (alegonhgoh.com) et poste Windows 11 joint au domaine, sur un réseau isolé 192.168.10.0/24",
+      "4 unités d'organisation, 4 groupes de sécurité et leurs utilisateurs",
+      "3 GPO de déploiement logiciel par MSI (Firefox, Chrome, Zoom)",
+      "Partages par département avec permissions NTFS",
+      "4 GPO de mappage de lecteurs avec ciblage au niveau de l'élément"
+    ],
+    "technologies": [
+      "Windows Server 2022",
+      "Active Directory (AD DS)",
+      "Stratégies de groupe (GPO)",
+      "NTFS",
+      "DNS",
+      "Windows 11",
+      "VMware Workstation"
+    ],
+    "role": "Auteur unique.",
+    "equipe": "",
+    "galerie": [],
+    "liens": [
+      {
+        "label": "Dépôt et rapports",
+        "url": "https://github.com/clintonalegonhgoh3-blip/GestionPro-Active-Directory"
+      }
+    ]
+  },
+  {
+    "id": "vaultx",
+    "titre": "VaultX : gestionnaire de mots de passe chiffré",
+    "resume": "Gestionnaire de mots de passe zero-knowledge, en français, pensé pour les particuliers et les PME en Afrique. Tout est chiffré dans le navigateur, aucune clé ne le quitte.",
+    "annee": "2026",
+    "categorie": "Cybersécurité & développement",
+    "vedette": false,
+    "image": "",
+    "sigle": "VX",
+    "tags": [
+      "React",
+      "Web Crypto API",
+      "AES-256-GCM",
+      "Vite"
+    ],
+    "contexte": "Projet réalisé pour le hackathon « The Engine: The Solutions 2025–2026 » d'IPNET.",
+    "realisations": [
+      "Coffre chiffré en AES-256-GCM, clé dérivée par PBKDF2-SHA256 (310 000 itérations, sel de 32 octets)",
+      "Générateur de mots de passe et de phrases de passe basé sur la Web Crypto API",
+      "Audit de sécurité : mots de passe faibles, réutilisés ou anciens de plus de 90 jours",
+      "Verrouillage automatique, effacement du presse-papiers après 30 secondes, export chiffré"
+    ],
+    "technologies": [
+      "React 18",
+      "Vite",
+      "Web Crypto API",
+      "JavaScript",
+      "Vercel"
+    ],
+    "role": "Co-auteur avec KOUDADZE Kodjogan Josias ; développement et intégration du code.",
+    "equipe": "",
+    "galerie": [],
+    "liens": [
+      {
+        "label": "Démo en ligne",
+        "url": "https://vaultx-seven.vercel.app"
+      },
+      {
+        "label": "Code source",
+        "url": "https://github.com/clintonalegonhgoh3-blip/vaultx"
+      }
+    ]
+  },
+  {
+    "id": "christ-presence-internationale",
+    "titre": "Site web Christ Présence Internationale",
+    "resume": "Prototype du site d'une église, responsive, avec thème clair/sombre automatique et formulaire de contact sécurisé. Projet mené en équipe de cinq avec revue de code et intégration continue.",
+    "annee": "2026",
+    "categorie": "Développement web & gestion de projet",
+    "vedette": false,
+    "image": "",
+    "sigle": "WEB",
+    "tags": [
+      "Node.js",
+      "Express",
+      "Jest",
+      "GitHub Actions"
+    ],
+    "contexte": "Projet d'équipe : six pages (Accueil, À propos, Horaires et activités, Enseignements, Contact, Mentions légales), contenu séparé du code dans des fichiers JSON modifiables sans programmer.",
+    "realisations": [
+      "Formulaire de contact validé côté navigateur et côté serveur, fonctionnel même sans JavaScript",
+      "Protections : limite de 5 messages par 15 minutes, champ piège anti-robots, en-têtes Helmet, échappement HTML",
+      "Tests automatiques Jest + Supertest lancés par GitHub Actions à chaque pull request",
+      "Génération d'une version statique du site"
+    ],
+    "technologies": [
+      "Node.js",
+      "Express",
+      "EJS",
+      "CSS",
+      "Jest",
+      "Supertest",
+      "GitHub Actions"
+    ],
+    "role": "Chef de projet d'une équipe de 5 : organisation des rôles, revue et fusion des pull requests, intégration continue, documentation et contenu.",
+    "equipe": "",
+    "galerie": [],
+    "liens": [
+      {
+        "label": "Code source",
+        "url": "https://github.com/clintonalegonhgoh3-blip/Christ-Presence-Internationale"
+      }
+    ]
+  },
+  {
+    "id": "supervision-zabbix",
+    "titre": "Supervision réseau avec Zabbix 7.0 LTS",
+    "resume": "Déploiement de Zabbix dans un laboratoire VMware multi-OS, résolution des problèmes MySQL et rédaction d'un guide technique complet présentant 13 protocoles de supervision.",
+    "annee": "2026",
+    "categorie": "Réseaux & supervision",
+    "vedette": false,
+    "image": "",
+    "sigle": "ZBX",
+    "tags": [
+      "Zabbix",
+      "Ubuntu Server",
+      "MySQL",
+      "VMware"
+    ],
+    "contexte": "Projet réalisé à IPNET Institute of Technology, Lomé.",
+    "realisations": [
+      "Déploiement de Zabbix 7.0 LTS sur un laboratoire VMware (Ubuntu Server 22.04, Kali Linux, Windows 10) sur le réseau 192.168.200.0/24",
+      "Diagnostic et résolution des problèmes liés à MySQL pendant la mise en place",
+      "Rédaction d'un guide technique complet et présentation de 13 protocoles de supervision"
+    ],
+    "technologies": [
+      "Zabbix 7.0 LTS",
+      "Ubuntu Server 22.04",
+      "MySQL",
+      "Kali Linux",
+      "Windows 10",
+      "VMware"
+    ],
+    "role": "",
+    "equipe": "",
+    "galerie": [],
+    "liens": []
+  }
+]
