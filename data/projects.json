@@ -153,7 +153,11 @@
     "liens": [
       {
         "label": "Démo en ligne",
-        "url": "https://vaultx-seven.vercel.app"
+        "url": "https://vaultx-uw35.vercel.app/"
+      },
+      {
+        "label": "Vidéo de présentation (7 min)",
+        "url": "https://drive.google.com/file/d/1Xeoqz2THR-ltrrQlU2W7BbZFqCc68AHZ/view?usp=drive_link"
       },
       {
         "label": "Code source",
